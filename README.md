@@ -4,6 +4,7 @@
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Gradio](https://img.shields.io/badge/Gradio-4.40.0-orange)](https://gradio.app/)
+[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -19,12 +20,27 @@ A **Category → Item** picker for inserting `__wildcard__` tokens into the prom
 
 ## 📋 Table of Contents
 
+- [What's New](#-whats-new)
 - [Screenshots](#-screenshots)
 - [Features](#-features)
 - [How it Works](#-how-it-works)
 - [Installation](#-installation)
 - [Settings](#-settings)
 - [Credits](#-credits)
+
+---
+
+## 🆕 What's New
+
+### v0.1.0 - First Release
+
+A Category → Item picker for inserting `__wildcard__` tokens into the prompt in Forge Neo, instead of hunting through folders or typing them by hand. Requires [sd-dynamic-prompts](https://github.com/adieyal/sd-dynamic-prompts) to resolve the tokens at generation time.
+
+- **Cascading picker**: one Category dropdown feeding an Item dropdown
+- **Auto-categorization** of every scanned wildcard, with whole composed-scene wildcards detected structurally
+- **Manual override**: a Categorize panel to fix a wrong guess, which always wins over the heuristic
+- **Live rescan** of the wildcards folder without reloading the UI
+- **Fully decoupled**: insertion is client-side, so it cannot affect sd-dynamic-prompts or other prompt extensions
 
 ---
 
