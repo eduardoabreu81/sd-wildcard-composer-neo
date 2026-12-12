@@ -42,6 +42,8 @@ A Category → Item picker for inserting `__wildcard__` tokens into the prompt i
 - **Live rescan** of the wildcards folder without reloading the UI
 - **Fully decoupled**: insertion is client-side, so it cannot affect sd-dynamic-prompts or other prompt extensions
 
+Full version history: [Changelog](https://github.com/eduardoabreu81/sd-wildcard-composer-neo/wiki/Changelog) on the wiki.
+
 ---
 
 ## 🖼️ Screenshots
