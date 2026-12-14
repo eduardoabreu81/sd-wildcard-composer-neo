@@ -5,7 +5,7 @@
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![reForge](https://img.shields.io/badge/reForge-Gradio_6-blue)](https://github.com/Panchovix/stable-diffusion-webui-reForge)
 [![Gradio](https://img.shields.io/badge/Gradio-4.40_%7C_6-orange)](https://gradio.app/)
-[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
+[![Version](https://img.shields.io/badge/Version-0.1.1-brightgreen)](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) and [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)**
@@ -32,6 +32,10 @@ A **Category → Item** picker for inserting `__wildcard__` tokens into the prom
 ---
 
 ## 🆕 What's New
+
+### v0.1.1 - Runs On reForge
+
+- **Runs on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)** - the Category list now starts empty on reForge (Gradio 6), so picking a category fills the Item list; before, the first category came preselected with no items to pick. Forge Neo is unchanged
 
 ### v0.1.0 - First Release
 
