@@ -3,11 +3,12 @@
 <div align="center">
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
-[![Gradio](https://img.shields.io/badge/Gradio-4.40.0-orange)](https://gradio.app/)
+[![reForge](https://img.shields.io/badge/reForge-Gradio_6-blue)](https://github.com/Panchovix/stable-diffusion-webui-reForge)
+[![Gradio](https://img.shields.io/badge/Gradio-4.40_%7C_6-orange)](https://gradio.app/)
 [![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/sd-wildcard-composer-neo)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
+> **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) and [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)**
 
 </div>
 
@@ -34,7 +35,7 @@ A **Category → Item** picker for inserting `__wildcard__` tokens into the prom
 
 ### v0.1.0 - First Release
 
-A Category → Item picker for inserting `__wildcard__` tokens into the prompt in Forge Neo, instead of hunting through folders or typing them by hand. Requires [sd-dynamic-prompts](https://github.com/adieyal/sd-dynamic-prompts) to resolve the tokens at generation time.
+A Category → Item picker for inserting `__wildcard__` tokens into the prompt in Forge Neo or reForge, instead of hunting through folders or typing them by hand. Requires [sd-dynamic-prompts](https://github.com/adieyal/sd-dynamic-prompts) to resolve the tokens at generation time.
 
 - **Cascading picker**: one Category dropdown feeding an Item dropdown
 - **Auto-categorization** of every scanned wildcard, with whole composed-scene wildcards detected structurally
@@ -83,12 +84,12 @@ The Category dropdown open mid-generation, listing all 23 categories with their 
 
 ## 📦 Installation
 
-1. Open Forge Neo WebUI
+1. Open Forge Neo or reForge
 2. Go to **Extensions** → **Install from URL**
 3. Paste: `https://github.com/eduardoabreu81/sd-wildcard-composer-neo`
 4. Click **Install** and reload the WebUI
 
-Requires [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) (Gradio 4.40.0), Python 3.10+, and `pyyaml` (installed automatically by `install.py` if missing).
+Requires [Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) (Gradio 4.40) or [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Gradio 6), Python 3.10+, and `pyyaml` (installed automatically by `install.py` if missing).
 
 ---
 

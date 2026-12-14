@@ -90,6 +90,9 @@ class WildcardComposerScript(scripts.Script):
             with gr.Row(variant="compact"):
                 category_picker = gr.Dropdown(
                     choices=_category_choices(),
+                    # empty until picked: Gradio 6 (reForge) would otherwise preselect the first category, which
+                    # fires no change, so Item stayed empty; Gradio 4's default is already None
+                    value=None,
                     label="Category",
                     elem_id=f"wcc_category_{tabname}",
                     allow_custom_value=False,
